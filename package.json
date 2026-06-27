@@ -1,0 +1,32 @@
+{
+  "name": "weather-calendar-mcp",
+  "module": "index.ts",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "Weather Calendar MCP",
+  "author": "Mohammad-k13",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "weather-calendar-mcp": "./dist/index.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "inspector": "npx @modelcontextprotocol/inspector tsx src/index.ts",
+    "prepublishOnly": "bun run build"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.22.0",
+    "@types/bun": "latest",
+    "@types/node": "^26.0.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}
